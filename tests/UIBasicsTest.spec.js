@@ -55,7 +55,7 @@ await page.pause();
 
 });
 
-test.only('Childwindow handle',async ({browser})=>
+test('Childwindow handle',async ({browser})=>
 {
 
 const context = await browser.newContext();
