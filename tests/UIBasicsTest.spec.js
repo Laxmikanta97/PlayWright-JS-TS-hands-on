@@ -51,7 +51,7 @@ await expect(docuementLink).toHaveAttribute("class","blinkingText");
 
 docuementLink.click();
 
-await page.pause();
+//await page.pause();
 
 });
 

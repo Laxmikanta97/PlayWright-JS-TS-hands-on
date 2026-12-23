@@ -1,6 +1,6 @@
 const {test,expect} = require('@playwright/test');
 
-test.only('Browser context validation error login',async ({page})=>
+test('Browser context validation error login',async ({page})=>
 {
 const productName = 'ZARA COAT 3';
 const products = page.locator(".card-body");
